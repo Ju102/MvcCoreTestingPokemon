@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MvcCoreTestingPokemon/MvcCoreTestingPokemon.csproj" />
+  <Project Path="NuGetPokemonJOR/NuGetPokemonJOR.csproj" />
+</Solution>
